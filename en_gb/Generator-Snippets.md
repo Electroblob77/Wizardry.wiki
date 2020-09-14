@@ -50,7 +50,36 @@ for(Spell spell : Spell.getSpells(Spell.allSpells)){
 	}
 }
 ```
+## Artefact item model generator
 
+```java
+Gson gson = new GsonBuilder().setPrettyPrinting().create();
+
+for(ItemArtefact artefact : ItemArtefact.artefacts){
+
+	try{
+
+		FileWriter writer = new FileWriter("generated\\" + artefact.getRegistryName().getPath() + ".json");
+
+		JsonObject json = new JsonObject();
+
+		json.addProperty("parent", "item/generated");
+
+		JsonObject textures = new JsonObject();
+
+		textures.addProperty("layer0", "ebwizardry:items/" + artefact.getRegistryName().getPath());
+
+		json.add("textures", textures);
+
+		gson.toJson(json, writer);
+
+		writer.close();
+
+	}catch(IOException e){
+		e.printStackTrace();
+	}
+}
+```
 ## Spell wiki page generator
 
 Yes, I even made a generator for that!
