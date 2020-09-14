@@ -2,7 +2,7 @@ This page explains how to add [[spells]] to your spell pack.
 
 ## Prerequisites
 - An addon mod ready to add spells to. You should have completed everything in the [[developing addons]] tutorial at this point.
-- Basic knowledge of the JSON file format.
+- Basic knowledge of the JSON file format. Have a read of the [JSON webpage](https://www.json.org/json-en.html) if you're unfamiliar with it.
 - An idea for a spell! The only limits here are your imagination and your programming skill, though the latter can always be improved with practice - and there's a whole modding community out there that can help you out if you get stuck.
 
 ## Writing the spell class
