@@ -24,7 +24,7 @@ These pages explain how to program addon mods for _Electroblob's Wizardry_, part
 
 There are two different ways to set up your workspace:
 - Using the wizardry jar file, stored locally (easier, but in some cases implementing `ISummonedCreature` won't compile)
-- Using CurseForge's Maven repository (more advanced, does not have the above problem)
+- Using CurseForge's Maven repository (more advanced, but more powerful)
 
 ### Using a local jar file
 
