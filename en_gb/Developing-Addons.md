@@ -22,11 +22,52 @@ These pages explain how to program addon mods for _Electroblob's Wizardry_, part
 
 ## Setting up your workspace
 
+There are two different ways to set up your workspace:
+- Using the wizardry jar file, stored locally (easier, but in some cases implementing `ISummonedCreature` won't compile)
+- Using CurseForge's Maven repository (more advanced, does not have the above problem)
+
+### Using a local jar file
+
 First you'll need to download the version of wizardry you wish to make a spell pack for, which can be found on curseforge ([here's the full list of downloads](https://www.curseforge.com/minecraft/mc-mods/electroblobs-wizardry/files)). Make sure you get the right **mod** version as well as the right Minecraft version. I recommend using the latest version of wizardry for the Minecraft version you want, as it will have the most API features and make your life easier.
 
 > Minor updates to wizardry shouldn't break the API, meaning that an addon written for 4.1.0 will work with 4.1.1, 4.1.2, etc. but not 4.2.x. However, the reverse is not necessarily true: if you use a new feature that was added in a minor patch, your addon won't work in older versions.
 
 Next, make a folder called `libs` inside your project folder (the one with build.gradle in) and put the wizardry jar in there. Now if you launch Minecraft in your development environment, wizardry should be fully working in-game.
+
+### Using Maven
+
+Maven is a build tool that allows dependencies to be fetched automatically from a URL, rather than downloading the jar file manually. As part of hosting mods, CurseForge provides a Maven repository allowing both compiled and deobfuscated versions to be fetched using Maven.
+
+> See the [curse knowledge base](https://authors.curseforge.com/knowledge-base/projects/529-api) for more details on their Maven API.
+
+Open up your `build.gradle` file and add a `repositories` block if you don't already have it:
+
+```
+repositories {
+
+}
+```
+
+Inside the `repositories` block, add the following:
+
+```
+maven {
+    name 'Curseforge Maven'
+    url 'https://minecraft.curseforge.com/api/maven/'
+}
+```
+
+Now, inside the `dependencies` block, add the line:
+
+`deobfCompile "electroblobs-wizardry:ElectroblobsWizardry:4.2.11:1.12.2"`
+
+replacing the numbers `4.2.11` and `1.12.2` with the Wizardry and Minecraft versions you are using. The part in the quotes is referred to as a _Maven classifier_.
+
+> An example of a working `build.gradle` file can be found in the [Twilight Forest Spell Pack repository](https://github.com/Electroblob77/TF-Spell-Pack/blob/master/build.gradle#L48) - note that this example uses `gradle.properties` to centralise the version numbers, I'd recommend doing this to help keep your workspace organised.
+
+Finally, run `gradlew setupDecompWorkspace`, restart your IDE if it's open, and refresh the Gradle project (`gradlew --refresh-dependencies`, or in IntelliJ IDEA you can click the refresh button in the Gradle tab). If it errors, check that you have typed all addresses and maven classifiers correctly, or try repeating the gradle commands (it can behave a bit weirdly sometimes!)
+
+## Attaching Wizardry's source code
 
 However, if you look inside the wizardry jar and open up any of the classes you'll notice they're completely unreadable. To get a readable version, you'll need to attach the source code. The source code for all versions can be downloaded as a `.zip` from GitHub as follows:
 
@@ -35,8 +76,6 @@ However, if you look inside the wizardry jar and open up any of the classes you'
 3. Click the little `.zip` icon below the release version number to download a zip file of the entire repository at that release
 
 Once you've downloaded the source code, rename the file extension from `.zip` to `.jar` and move the file somewhere sensible (don't put it in `libs` or Forge will think you have duplicate mods). Now use your IDE to attach the source jar to the compiled jar - again, if you don't know how, you'll need to look up how to do this for the IDE you're using.
-
-> If (unlike me) you know what you're doing with Gradle and Maven, you can use the CurseForge Maven as an alternative to storing wizardry jars locally. See the [curse knowledge base](https://authors.curseforge.com/knowledge-base/projects/529-api) for more details.
 
 ## Specifying wizardry as a dependency
 
