@@ -82,5 +82,5 @@ Some of these classes are _parametrised_, meaning a type parameter should be sup
 That covers the basics of adding your own spells to wizardry, but it's likely that at some point you'll want to do something that requires more than just a spell class. Fortunately, wizardry already has some classes that can help you:
 
 - If you want to add custom entities for your spell, there are some base classes you can use for that. See [[Adding Entities]] for more details.
-- You might also want to add particle effects to your spells. Vanilla Minecraft has a fair few itself, but there are also some that are added by wizardry. To spawn these, use `Wizardry.proxy.spawnParticle(...)`, and pass the `WizardryParticleType` that you want to spawn into the method parameters.
+- You might also want to add particle effects to your spells. Vanilla Minecraft has a fair few itself, but there are also some that are added by wizardry. To spawn these, use `ParticleBuilder` (more information can be found in the javadoc for that class).
 - `WandHelper` in `electroblob.wizardry` might also come in handy if you plan to interact with wand data at all.
