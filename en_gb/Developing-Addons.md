@@ -5,9 +5,7 @@ These pages explain how to program addon mods for _Electroblob's Wizardry_, part
 ## Pages in this category
 
 [[Adding Spells]]  
-[[Adding Wand Upgrades]]  
 [[Adding Entities]]  
-[[Miscellaneous Features]]  
 [[Generator Snippets]]  
 [[Compiling and Publishing]]
 
