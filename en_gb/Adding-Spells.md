@@ -42,7 +42,7 @@ public static void register(RegistryEvent.Register<Spell> event){
 
 > The older `GameRegistry.register(...)` methods still exist in Forge, but because of how wizardry processes the registered spells, these **will not work** for spells - you must use registry events.
 
-That's it for the required stuff! If you load up the game, you should now see a spell book and (if your spell isn't continuous) a scroll for your spell in the Spells tab of the creative mode inventory, and with any luck you'll be able to cast your spell in-game.
+That's it for the required stuff! If you load up the game, you should now see a spell book and a scroll for your spell in the Spells tab of the creative mode inventory, and with any luck you'll be able to cast your spell in-game.
 
 ## Making your spell look nice
 
