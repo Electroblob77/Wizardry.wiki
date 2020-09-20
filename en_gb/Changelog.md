@@ -17,6 +17,121 @@ This is a master changelog covering all released versions of wizardry. Individua
 
 ## 1.12.2 Versions
 
+### Version 4.2.11 - The final batch of fixes for 4.2
+
+\+ Added config options for disabling the screen shake and blink effects  
+\+ Updated Chinese translations, courtesy of Hokorizero, TUsama and Determancer  
+\* Magical silk now accepts any ore dictionary string items, rather than requiring actual string  
+\* The mending enchantment may no longer be applied to wizard armour (it didn't do anything anyway), closing issue #383  
+\# Fixed issue #379, where the game would crash when a cow from AbyssalCraft was killed by the slime spell  
+\# Fixed issue #382, where the game would crash upon trying to place runestone with metadata 0 (obtained via /give)  
+\# Fixed issue #384, where the game would sometimes crash when updating old worlds  
+\# Fixed issue #394, where NPCs casting grapple would sometimes crash the game  
+\# Fixed issue #395, where the replaceVanillaFireballs config option wasn't synchronising properly  
+\# Fixed issue #397, where possession was still applying its shaders to all players in the vicinity  
+\# Optimised arcane lock rendering, hopefully fixing #399  
+\# Fixed issue #402, I have no idea what it was or how it happened but it won't any more!  
+\# Fixed issue #403, where artefact loot tables weren't registered properly so addons could not use them  
+\# Fixed issue #404, where the game would crash due to the wrong encoding being used in the chinese handbook translation file  
+\# Fixed a crash when throwing stuff with the greater telekinesis spell using the /cast command  
+\# Fixed replenish hunger and satiety not restoring the intended amount of food, and corrected their descriptions  
+\# Targets now dismount whatever they are riding when possessed, they no longer return to what they were riding after the possession ends  
+\# Fixed an issue with wildcards in the config  
+\- Removed the debug particle from the divination spell (it got left in by mistake...)  
+\- Removed redundant .txt handbook translations for languages that now have .json versions  
+
+### Version 4.2.10 - Fixes, translations and tweaks
+
+\+ Added Taiwanese translations, courtesy of chesterccj305  
+\* All of wizardry's structures are now a bit more common by default  
+\* Wizardry now requires Antique Atlas (if installed) to be version 4.6 or newer, fixing issue #378  
+\* Tomes of arcana are now a bit more common in wizardry's structures, and are now more likely to be apprentice tier (the overall effect is that apprentice tomes are significantly more common, and advanced/master tomes are slightly more common)  
+\* Wizards and evil wizards can no longer cast heal ally (it was nice of them though, even if it was an accident...)  
+\# Fixed issue #351, where the replaceVanillaFireballs config option was not synchronised  
+\# Fixed issue #365, an error in the Spanish handbook translations which would crash the game on launch  
+\# Moved the spell book GUI tier, element and mana cost text to the lang files, fixing issue #368  
+\# Fixed issue #370, where not specifying the metadata for currency items in the config led to the item displayed in the trade window having a missing texture  
+\# Fixed issue #371, where ice spikes would crash the game if their caster logged out  
+\# Fixed issue #372, where structures only spawned on top of 'cavern' dimensions like the nether  
+\# Added backwards compatibility to convert old Antique Atlas markers to the new format, their labels should now translate correctly  
+\# Fixed fireballs and iceballs not respecting the playerBlockDamage config option  
+\# The vanilla fall damage replacement is now only processed on the server, hopefully this will fix some inconsistencies  
+
+### Version 4.2.9 - Getting twilight-ready!
+
+\+ Added German translations, courtesy of BirdyDragon  
+\+ Updated Chinese translations, courtesy of Hokorizero and TUsama  
+\+ Updated Spanish translations, courtesy of Alsentar  
+\+ The screen now shakes when shockwave is cast nearby, and when a meteor or lightning hammer lands nearby  
+\+ Items and blocks specified in the config now support metadata, resolving issue #353  
+	\> For example, minecraft:coal:1 can be used to specify charcoal  
+	\> If no metadata is specified, the entry will match all metadata values  
+\* Made some tweaks to the random_spell loot function to minimise the chance of empty books generating  
+\* Shockwave no longer prints '[player] resisted Shockwave' when the playersMoveEachOther option is disabled  
+\# Fixed issue #323, where newer version of Antique Atlas would fail to translate wizardry's custom marker names  
+\# Possibly fixed issue #359 (and maybe even the ancient issue #15!), a syncing issue with the snare block  
+\# Fixed issue #362, where the game would crash when summoned creatures were killed by forest of thorns with CoFH Core installed  
+\# Fixed a bug where casting shockwave near a player wearing an amulet of anchoring, or with playersMoveEachOther disabled, would cause the spell to not affect some other nearby players or mobs  
+\# Fixed earthquake not making the screen shake  
+\# Fixed a bug where the pocket furnace item blacklist checked the smelting result, not the item being smelted  
+\# Fixed a bug where the blink effect was being ticked twice  
+
+### Version 4.2.8 - Tweaking this, fixing that
+
+\+ Wizardry's custom fireballs can now be parried like vanilla ones, fixing issue #335  
+\+ Wizards can now cast grapple... enjoy!  
+\+ Wizards can now cast snowball (but they don't naturally spawn with it equipped)  
+\* Updated Russian translations, courtesy of bigenergy  
+\* Wizardry's custom fall damage can no longer deal more damage than normal vanilla fall damage would have dealt  
+\* Tweaked how constructs deal periodic damage so mobs don't all get hit at once, makes it look more natural  
+\* Tomes of arcana now have more accurate descriptions, fixing issue #330  
+\* Miscellaneous API improvements:  
+    \> Added a SpellThrowable class for spells that shoot vanilla projectiles and projectiles from other mods  
+    \> Added entity- and tileentity-sensitive versions of Spell#canBeCastByNPCs and Spell#canBeCastByDispensers - you can use these, for example, to make spells that wizards can only equip if they spawn in a particluar location  
+    \> Added chainable methods for setting which items (as in books/scrolls) a spell can appear on, and which entities can spawn with it equipped  
+    \> Added an overload to WizardrySounds#createSound(...) that accepts a mod ID; mainly for use by the Spell class  
+    \> Added similar overloads for the texture creation methods in ParticleWizardry  
+    \> All of the sound-related methods in the Spell class now use the appropriate mod ID for that spell; you should no longer have to override them for normal spells  
+    \> Wizardry.proxy.addMultiLineDescription(...) now accepts format arguments  
+\# Fixed issue #178, where players would immediately die again after resurrecting when potion core was installed  
+\# Fixed issue #299, where the game would freeze due to a circular reference in NBT (somehow?!) - this now prints an error to the console  
+\# Fixed issue #317, where empowering presence could be cast repeatedly to get unlimited levels of the empowerment effect  
+\# Fixed issue #336, where teleporting away or logging out when near an entity with the slow time effect sometimes resulted in a player or mob being invulnerable and unable to affect the world  
+\# Fixed issue #345, where wizards, evil wizards and phoenixes would play their continuous spell sounds every tick  
+\# Fixed an issue where tomes of arcana would display an incorrect tier in their tooltips  
+\# Fixed a (virtually unnoticeable) rounding error related to invisibility when wearing wizard armour  
+\# Erased the stray pixel from the Skyrim-style HUD skin (What? It was annoying me...)  
+
+### Version 4.2.7 - Hotfix
+
+\* Smoke bombs now apply blindness to mobs as well as the mind trick effect - this should make it work better with Dynamic Stealth  
+\# Found the earth mage leggings texture, somehow it must have fallen down the back of the sofa  
+\# Fixed rounding errors when handling mana consumed by continuous spells, this was mainly noticeable when casting spells costing 5/second with a full matching armour set  
+\# Fixed an issue where enchanting scrolls with crystal shards or grand crystals used the mana value for regular magic crystals  
+\# Fixed an issue where Lycanite's mobs would not drop wizardry loot, courtesy of Azim-Palmer  
+
+### Version 4.2.6 - A few festive fixes
+
+\+ Added a damage property to the frost axe spell JSON file, fixing issue #322  
+\+ Added a config option to disable growing crystal flowers with bonemeal  
+\+ Decked the halls  
+\# Fixed issue #170 (and hopefully #208, #289 and #313), a GL state issue affecting rendering from other mods - courtesy of UltraHex  
+\# Fixed issue #261, where the frostbite skin overlay effect would stop the second layer of a player's skin from rendering until they left the game or changed their skin customisation settings  
+\# Fixed issue #262, where ice giants and phoenixes spawned from eggs would try to attack players in creative mode  
+\# Fixed issue #280, where all nearby players would see the on-screen blink effect when a player cast blink  
+\# Fixed issue #288, where OCDevices would query conjured item max damage before spell initialisation, causing a crash  
+\# Jingled the bells  
+\# Fixed issue #291, an error when loading wizard NBT data  
+\# Fixed issue #294, where wizard armour would sometimes break when it ran out of mana  
+\# Fixed issues #298 and #304, crashes (server and client respectively) caused by a ConcurrentModificationException when updating dispenser casting  
+\# Fixed issue #303, where the ring of chaining effect would attack the player wearing it  
+\# Fixed issue #305, where arcane-locked blocks would cause VoxelMap to crash  
+\# Fixed issue #306, a server error when creating ice spikes  
+\# Fixed issue #307, where re-remembering the same stone circle location would sometimes crash the game  
+\# Wrapped the presents  
+\# Fixed an issue where Lycanite's mobs with the frostbite effect would cause a rendering error, resulting in weird graphical glitches - courtesy of Azim-Palmer  
+\# Fixed an issue where black hole would grow indefinitely if the client got out of sync  
+
 ### Version 4.2.5 - Hotfix
 
 \# Fixed issue #274, where spawning conditions for wizardry's hostile mobs were incorrectly applied to all hostile mobs
