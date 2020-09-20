@@ -10,18 +10,25 @@ No mod that existed at the time fitted the bill - and so _Electroblob's Wizardry
 
 I took inspiration for spells from various places, including:
 - _The Elder Scrolls V: Skyrim_. A lot of spells resemble the ones in Skyrim, for the simple reason that they're just so good! There's a reason Skyrim is so popular. However, I didn't want to make a 'Skyrim mod', as that would have tied me into only the content from Skyrim and limited the mod's originality.
-- _Dungeons and Dragons_. Magic missile is an example of an idea from there.
+- _Dungeons and Dragons_. Magic missile is an example of a spell straight out of D&D, but more often than not I borrow certain aspects of spells and reimagine them to fit better in the blocky world of Minecraft.
 - _Dark souls_. Shadow ward, lightning arrow, that sort of thing.
 - Vanilla Minecraft itself! Some spells simply came from thinking of things that would fit nicely into the existing game, like vanishing box, pocket furnace and growth aura.
+- Suggestions from the community! Ideas are always welcome, and I do genuinely read them. Sometimes I'll take parts of ideas I like and add my own twist, sometimes I'll write some of my own lore around them, and a few are so good they deserve to be added as they are!
 
 My main aims for the mod are as follows:
 - Mana should be gained by doing what you'd do normally in vanilla Minecraft: mining, exploring and farming.
 - Progression requires exploration.
-- Keep blocks, items and crafting recipes to a minimum.
+- Keep crafting recipes to a minimum, and don't overwhelm players with items and blocks either.
 - Make the spells useful, playable and balanced. Not so useless that players instantly switch to a sword, but not so overpowered that they never use a sword again.
 - Intuitive mechanics and a short set-up phase - a player should have access to novice spells at about the same stage as they get iron equipment.
 
-The real moment of inspiration came when I realised the spell system I had created would be perfect for expanding upon, allowing any number of new spells to be added later on should users grow tired of the ones in the base mod. Several fans have taken it upon themselves to write spell packs and other addons using this system - you can find links to these on wizardry's CurseForge page.
+The real moment of inspiration came when I realised the spell system I had created would be perfect for expanding upon, allowing any number of new spells to be added later on should users grow tired of the ones in the base mod. Several fans have taken it upon themselves to write spell packs and other addons using this system, and I've even written one myself - you can find links to all of these on wizardry's CurseForge page.
+
+## "How can I get into modding?"
+
+I get asked this surprisingly often, and the simple answer is: give it a go! Search for an up-to-date tutorial on getting started with modding Minecraft, follow it carefully, and go from there. If you get stuck, there's a whole community out there who will be happy to help.
+
+A lot of modders will say you have to learn Java first. I disagree! Whilst it's certainly easier to start modding if you already know the basics of Java, it's difficult (and rather boring) to learn Java properly without a real program for context. For this reason, I think it's better to jump straight in and start following tutorials, but _making sure you understand_ what the code is doing as you go, looking things up if you need to. This is how I did it, and it's served me well so far!
 
 ## Credits
 
@@ -46,6 +53,9 @@ In addition, I'd like to thank the following individuals for their contributions
 - Tora-B
 - Avatair
 - Aeronica
+- UltraHex
+- Azim-Palmer
+- raoulvdberge
 
 #### Translations
 
