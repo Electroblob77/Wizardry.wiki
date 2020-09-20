@@ -67,9 +67,9 @@ Finally, run `gradlew setupDecompWorkspace`, restart your IDE if it's open, and 
 
 ## Attaching Wizardry's source code
 
-However, if you look inside the wizardry jar and open up any of the classes you'll notice they're completely unreadable. To get a readable version, you'll need to attach the source code. The source code for all versions can be downloaded as a `.zip` from GitHub as follows:
+Whichever way you chose to set up your workspace, if you look inside the wizardry jar and open up any of the classes you'll notice they're completely unreadable. To get a readable version, you'll need to attach the source code. The source code for all versions can be downloaded as a `.zip` from GitHub as follows:
 
-1. Go to the [releases page](https://github.com/Electroblob77/Wizardry/releases) for wizardry's GitHub repository (you can also access this from the main page by clicking releases in the menu bar just above the file tree)
+1. Go to the [releases page](https://github.com/Electroblob77/Wizardry/releases) for wizardry's GitHub repository (you can also access this from the main page by clicking releases on the right of the page)
 2. Find the release you're developing for in the list
 3. Click the little `.zip` icon below the release version number to download a zip file of the entire repository at that release
 
@@ -91,7 +91,9 @@ You can also specify a version or range of versions your addon is for, by append
 
 `dependencies="required-after:ebwizardry@[4.2.0,4.3)"`
 
-> The page on [structuring your mod](https://mcforge.readthedocs.io/en/latest/gettingstarted/structuring/) in the Forge documentation contains lots of useful information about the `@Mod` annotation and the `mcmod.info` file.
+It is also possible to define this information in your `mcmod.info` file instead, if `useMetadata` is enabled in your `@Mod' annotation.
+
+> The page on [structuring your mod](https://mcforge.readthedocs.io/en/1.12.x/gettingstarted/structuring/) in the Forge documentation contains lots of useful information about the `@Mod` annotation and the `mcmod.info` file.
 
 ---
 
