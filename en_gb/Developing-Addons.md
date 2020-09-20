@@ -57,9 +57,9 @@ maven {
 
 Now, inside the `dependencies` block, add the line:
 
-`deobfCompile "electroblobs-wizardry:ElectroblobsWizardry:4.2.11:1.12.2"`
+`deobfCompile "electroblobs-wizardry:ElectroblobsWizardry:4.2.11:MC1.12.2"`
 
-replacing the numbers `4.2.11` and `1.12.2` with the Wizardry and Minecraft versions you are using. The part in the quotes is referred to as a _Maven classifier_.
+replacing the numbers `4.2.11` and `1.12.2` with the Wizardry and Minecraft versions you are using (make sure you keep the `MC` before the Minecraft version). The part in the quotes is referred to as a _Maven classifier_.
 
 > An example of a working `build.gradle` file can be found in the [Twilight Forest Spell Pack repository](https://github.com/Electroblob77/TF-Spell-Pack/blob/master/build.gradle#L48) - note that this example uses `gradle.properties` to centralise the version numbers, I'd recommend doing this to help keep your workspace organised.
 
