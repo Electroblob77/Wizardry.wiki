@@ -46,7 +46,7 @@ repositories {
 }
 ```
 
-Inside the `repositories` block, add the following:
+Inside the `repositories` block (the top-level one, not the one inside `buildscript`), add the following:
 
 ```
 maven {
