@@ -28,7 +28,7 @@ The real moment of inspiration came when I realised the spell system I had creat
 
 I get asked this surprisingly often, and the simple answer is: give it a go! Search for an up-to-date tutorial on getting started with modding Minecraft, follow it carefully, and go from there. If you get stuck, there's a whole community out there who will be happy to help.
 
-A lot of modders will say you have to learn Java first. I disagree! Whilst it's certainly easier to start modding if you already know the basics of Java, it's difficult (and rather boring) to learn Java properly without a real program for context. For this reason, I think it's better to jump straight in and start following tutorials, but _making sure you understand_ what the code is doing as you go, looking things up if you need to. This is how I did it, and it's served me well so far!
+A lot of modders will say you have to learn Java first. I disagree! Whilst it's certainly easier to start modding if you already know the basics of Java, it's difficult (and rather boring) to learn Java properly without a real program for context. For this reason, I think it's better to jump in and start following tutorials, but _making sure you understand_ what the code is doing as you go, looking things up if you need to. Once you have a basic mod to work with, you can read more about the Java language and put it into practice as you learn. This is how I did it, and it's served me well so far!
 
 ## Credits
 
