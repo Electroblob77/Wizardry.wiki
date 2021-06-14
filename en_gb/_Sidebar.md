@@ -14,7 +14,8 @@
 [[images/icons/target_pointer.png]] [[Minion Targeting|Minion-Targeting]]  
 [[images/icons/configuration.png]] [[Configuration|Configuration]]  
 [[images/icons/loot_functions.png]] [[Loot Functions|Loot-Functions]]  
-[[images/icons/spell_properties.png]] [[Spell Properties]]
+[[images/icons/spell_properties.png]] [[Spell Properties]]  
+🎯 [[Troubleshooting]]
 ### Development
 [[images/icons/parchment.png]] [[Changelog|Changelog]]  
 [[images/icons/addon_development.png]] [[Developing Addons|Developing-Addons]]  
