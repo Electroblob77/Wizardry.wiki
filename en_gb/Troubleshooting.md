@@ -80,6 +80,27 @@ When in singleplayer or hosting a LAN game, server lag can cause client lag (and
 
 When it comes to lag, [[LagGoggles|Troubleshooting#laggoggles]] is your friend!
 
+### Built-in debug tools
+
+Minecraft has a built-in set of debug tools which can be really useful and are available without having to install extra mods. As well as the familiar debug screen (activated by pressing **F3**), there are a bunch of other shortcuts that can help with diagnosing problems. Here are a few particularly useful ones:
+
+- **F3 + H** toggles advanced item tooltips
+- **F3 + B** toggles entity hitbox display
+- **F3 + G** toggles display of chunk boundaries
+- **F3 + A** reloads all chunks
+- **F3 + C** deliberately crashes the game when held for 6 seconds (useful for generating an up-to-date loaded mods table and system info)
+- **Shift + F3** shows the debug screen with additional profiler pie chart
+- **Alt + F3** shows the debug screen with additional frame time (fps) graph
+
+Use **F3 + Q** to display a list of debug shortcuts in the chat. A full list is also available on [Minecraft's help pages](https://help.minecraft.net/hc/en-us/articles/360059148111-Minecraft-Java-Edition-Hotkeys).
+
+### Querying with commands
+
+You can use vanilla Minecraft commands to quickly show information about specific objects in-game:
+
+- `/entitydata @e[r=2,type=!player] {}` will display NBT data in the chat (without modifying it) for all entities standing within 2 blocks of the player
+- `/blockdata ~ ~-1 ~ {}` will display NBT data in the chat for the block below the player (change the coordinates as necessary)
+
 ## Crash Report Cheat Sheet
 
 ### Filename
@@ -129,7 +150,7 @@ java.lang.NullPointerException: Unexpected error
 The first line tells you the specific type of error followed by a short description message (often the same as the general description from earlier). Some types usually indicate certain kinds of problem:
 - `NoSuchFieldError`, `NoSuchMethodError` and `NoClassDefFoundError` usually indicate out-of-date mods or addons. On a dedicated server, these can occasionally be caused by mistakes in the code.
 - `JSONSyntaxException` indicates there is something wrong with the JSON files (usually a missing bracket or comma), i.e. recipes, advancements, spell properties and so on - usually the description message will give more details.
-- `OutOfMemoryError` indicates that the game has run out of memory (RAM) - contrary to popular belief, allocating more RAM will **not** fix this issue! It is almost always an mistake in the code. Usually this error is preceded by large amounts of lag - [[LagGoggles|Troubleshooting#laggoggles]] can really help with diagnosing this.
+- `OutOfMemoryError` indicates that the game has run out of memory (RAM) - contrary to popular belief, allocating more RAM will **not** fix this issue! It is almost always a mistake in the code. Usually this error is preceded by large amounts of lag - [[LagGoggles|Troubleshooting#laggoggles]] can really help with diagnosing this.
 - `StackOverflowError` indicates that something has caused an infinite loop, usually two mods triggering each other's event handlers repeatedly. The stacktrace following this error type normally repeats itself many times.
 
 Sometimes you get a second line starting with `Caused by:`, this indicates the underlying error that caused the first one.
@@ -204,3 +225,19 @@ Again, there is lots of potentially useful information here. Probably the most u
 
 ### LagGoggles
 LagGoggles is a mod that shows you what objects in the world are causing lag, and has a bunch of useful profiling tools for narrowing down the problematic code. LagGoggles is available [here](https://www.curseforge.com/minecraft/mc-mods/laggoggles) - simply install it like any other mod and you'll have access to a load of useful troubleshooting tools!
+
+### HWYLA
+HWYLA is a simple mod that will show you more information about various things in-game when you look at them or hover over them in GUIs. It's available [here](https://www.curseforge.com/minecraft/mc-mods/hwyla) - again, simply drop it in with the rest of your mods.
+
+### Technical Info on Minecraft Wiki
+- [Commands](https://minecraft.fandom.com/wiki/Commands): Syntax for vanilla Minecraft's commands
+- [Chunk Format](https://minecraft.fandom.com/wiki/Chunk_format): NBT structure for blocks, entities and tile entities
+- [player.dat Format](https://minecraft.fandom.com/wiki/Player.dat_format): NBT structure for players and items
+- [Java Edition Data Values Pre-Flattening](https://minecraft.fandom.com/wiki/Java_Edition_data_values/Pre-flattening): Data values for everything in vanilla Minecraft 1.12
+- [Loot Tables](https://minecraft.fandom.com/wiki/Loot_table): Structure of loot table JSON files
+- [Advancement JSON Format](https://minecraft.fandom.com/wiki/Advancement/JSON_format): Structure of advancement JSON files
+
+### Technical Info on Wizardry's Wiki
+- [[Commands]]: Syntax for Wizardry's commands
+- [[Loot Functions|Loot-Functions]]: Structure of Wizardry's loot functions (for use in loot table JSON files)
+- [[Spell Properties|Spell-Properties]]: Explanation and structure of spell properties JSON files
