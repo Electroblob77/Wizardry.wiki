@@ -1,5 +1,7 @@
 This page is a how-to for those unfamiliar with fixing mod problems.
 
+_This guide is intended for Minecraft 1.12 and Wizardry 4.3, but most of it is relevant to any game/mod version._
+
 ## Contents
 - **[[Troubleshooting 101|Troubleshooting#troubleshooting-101]]**: Start here!
 - **[[How to Find Stuff|Troubleshooting#how-to-find-stuff]]**: How to locate useful information for troubleshooting and bug reports
