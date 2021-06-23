@@ -41,11 +41,11 @@ If you're not sure where it is, an easy way of getting there is to launch your m
 Navigate to your game directory and find the folder called `crash-reports`. Every time Minecraft crashes, it creates a plain text (`.txt`) file in here. They are named with the date and time they were created so it should be easy to find the most recent one.
 
 ### Logs
-Navigate to your game directory and find the folder called `logs`. In here will be a bunch of files with dates as their filenames; these are previous log files. Most of them will be `.gz` files, meaning they are compressed (gzipped). You can open these with an archive program such as _7zip_.
+Navigate to your game directory and find the folder called `logs`. The most important file in this folder is `latest.log`. **If you are asked for a log file, this is probably the one you want.** This is the console output for the most recent time the game was run, and it can be opened directly with a text editor. It gets overwritten every time the game is launched so make a copy if you need to keep it!
 
-The most important file in this folder is `latest.log`. **If you are asked for a log file, this is probably the one you want.** This is the console output for the most recent time the game was run; you can open this one directly with a text editor. It gets overwritten every time the game is launched so make a copy if you need to keep it!
+The rest of the files in the `logs` folder provide more detailed logs of various parts of the game, including startup, client and server. These can be useful in certain situations, you'll be asked for the relevant one if necessary.
 
-The rest of the files in the `logs` folder provide more detailed logs of various parts of the game, including startup, client and server. They can also be opened directly with a text editor, but are rarely needed.
+You might also see a bunch of files with dates as their filenames; these are previous log files. Most of them will be `.gz` files, meaning they are compressed (gzipped). You can open these with an archive program such as _7zip_.
 
 ### Mod List
 A good way of getting a mod list is to open the most recent crash report and find the [[loaded mods table|Troubleshooting#system-details]] at the end. This is particularly helpful because it gives the version numbers and mod IDs of each mod. If you don't have a suitable crash report, navigate to your game directory, open the `mods` folder and take a screenshot of everything inside it.
