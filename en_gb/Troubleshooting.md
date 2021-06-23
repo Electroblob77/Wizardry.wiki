@@ -37,6 +37,8 @@ First, you need to navigate to your _game directory_. This is the folder that Mi
 
 If you're not sure where it is, an easy way of getting there is to launch your modded game and go to the resource packs menu. Click _Open Resource Pack Folder_ to open up a file explorer window in the resource packs folder, then go up one level. You should see a bunch of folders including `saves`, `mods`, and `screenshots` - this is your game directory.
 
+> If you're running a dedicated server, the game directory structure is mostly the same minus some client-only folders such as `screenshots`. You're probably already familiar with it since it's where you installed your mods when you set up the server.
+
 ### Crash Reports
 Navigate to your game directory and find the folder called `crash-reports`. Every time Minecraft crashes, it creates a plain text (`.txt`) file in here. They are named with the date and time they were created so it should be easy to find the most recent one.
 
