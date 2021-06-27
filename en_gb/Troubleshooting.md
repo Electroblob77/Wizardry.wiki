@@ -107,6 +107,8 @@ You can use vanilla Minecraft commands to quickly show information about specifi
 
 ## Crash Report Cheat Sheet
 
+> Please note that certain mods such as VanillaFix may change the format of crash reports; the same information should still be there but it may look different or be in a different order.
+
 ### Filename
 Crash reports are plain text (`.txt`) files with names that start with `crash-` and contain the date and time the crash happened and whether it happened on the client or server side. They are stored in the `crash-reports` folder inside your game directory.
 
