@@ -74,7 +74,7 @@ Spell properties are loaded from 3 locations, which can be thought of like 'laye
      Here is an example path for tweaking a base mod spell:
      `\config\ebwizardry\spells\ebwizardry\magic_missile.json` - note the `ebwizardry` subfolder
 
-     Here is an example for tweaking an a spell pack spell:
+     Here is an example for tweaking a spell pack spell:
      `.minecraft\config\ebwizardry\spells\ancientspellcraft\armageddon.json` - note that the addon's modid is needed as a subfolder
 
 3. `mods/[wizardry/addon jar]/assets/[mod id]/spells` - Contains the built-in default spell properties. If you're developing an addon, this is where your spell properties files live. These files are loaded on startup, so the game must be restarted for changes to take effect.
