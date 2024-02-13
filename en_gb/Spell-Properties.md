@@ -70,6 +70,13 @@ Spell properties are loaded from 3 locations, which can be thought of like 'laye
 
 1. `saves/[world save]/data/spells` - Contains world-specific spell properties, which override the other two locations. Within this folder, spells are organised into subfolders by mod id, so all the spells in the base mod will be in a folder `ebwizardry`. These files are loaded on world load, so in singleplayer or LAN they can be reloaded by quitting to the main menu and reopening the world.
 2. `config/ebwizardry/spells` - Contains global custom spell properties, which override the built-in ones. Within this folder, spells are organised into subfolders by mod id, so all the spells in the base mod will be in a folder `ebwizardry`. These files are loaded on startup, so the game must be restarted for changes to take effect.
+
+     Here is an example path for tweaking a base mod spell:
+     `\config\ebwizardry\spells\ebwizardry\magic_missile.json` - note the `ebwizardry` subfolder
+
+     Here is an example for tweaking an a spell pack spell:
+     `.minecraft\config\ebwizardry\spells\ancientspellcraft\armageddon.json` - note that the addon's modid is needed as a subfolder
+
 3. `mods/[wizardry/addon jar]/assets/[mod id]/spells` - Contains the built-in default spell properties. If you're developing an addon, this is where your spell properties files live. These files are loaded on startup, so the game must be restarted for changes to take effect.
 
 By default, neither the world-specific (1) or config (2) spell JSON folders exist - they must be created manually. Custom spell properties files can then be put into the folder to modify them. These files must be complete as described above, or the game will crash with a `JSONSyntaxException` (it is not currently possible to specify only some of the properties and have the built-in properties file determine the rest). The default spell properties files can be extracted from the wizardry or addon jar, or you can view and download the ones from the base mod [here](https://github.com/Electroblob77/Wizardry/tree/1.12.2/src/main/resources/assets/ebwizardry/spells).
