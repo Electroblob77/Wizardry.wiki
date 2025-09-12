@@ -12,6 +12,10 @@ These pages explain how to program addon mods for _Electroblob's Wizardry_, part
 ---
 # Getting Started
 
+## If you don't want to start from scratch, check out the spell pack template mod
+https://github.com/WinDanesz/SpellPackTemplate
+Join the EBwiz discord for support.
+
 ## Prerequisites
 
 - A reasonable knowledge of the basics of modding with _Minecraft Forge_: an understanding of simple Java, how to make blocks, items and such like, and familiarity with the registry and event handling systems. That said, I have made every effort to explain things as clearly as I can along the way.
