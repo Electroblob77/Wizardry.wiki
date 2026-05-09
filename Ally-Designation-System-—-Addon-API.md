@@ -1,5 +1,3 @@
-# Ally Designation System — Addon API
-
 This document describes how external mods can integrate with Wizardry's ally designation system to make their own summoned or otherwise-owned entities recognised as allies by Wizardry spells, constructs, and minions.
 
 ---
